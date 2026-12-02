@@ -1,0 +1,11 @@
+{
+  "productId": "patina",
+  "permissions": [
+    "sdk-connect",
+    "sdk-settings-read",
+    "sdk-projects-register",
+    "sdk-workspace-read",
+    "sdk-resources-read",
+    "sdk-notifications-send"
+  ]
+}

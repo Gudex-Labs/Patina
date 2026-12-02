@@ -1,0 +1,16 @@
+; FBX 7.4.0 fixture, original quad with two material assignments
+FBXHeaderExtension: { FBXVersion: 7400 }
+GlobalSettings: { Properties70: { P: "UnitScaleFactor", "double", "Number", "", 100 } }
+Objects: {
+ Geometry: 1, "Geometry::Panel", "Mesh" {
+ Vertices: *12 { a: 0,0,0,1,0,0,1,1,0,0,1,0 }
+ PolygonVertexIndex: *6 { a: 0,1,-3,0,2,-4 }
+ LayerElementUV: 0 { MappingInformationType: "ByPolygonVertex" ReferenceInformationType: "IndexToDirect" UV: *8 { a: 0,0,1,0,1,1,0,1 } UVIndex: *6 { a: 0,1,2,0,2,3 } }
+ LayerElementNormal: 0 { MappingInformationType: "AllSame" ReferenceInformationType: "Direct" Normals: *3 { a: 0,0,1 } }
+ LayerElementMaterial: 0 { MappingInformationType: "ByPolygon" ReferenceInformationType: "IndexToDirect" Materials: *2 { a: 0,1 } }
+ }
+ Model: 2, "Model::Panel_low", "Mesh" { Properties70: { P: "Lcl Translation", "Lcl Translation", "", "A", 2,3,4 } }
+ Material: 3, "Material::Steel", "" {}
+ Material: 4, "Material::Coat", "" {}
+}
+Connections: { C: "OO",1,2 C: "OO",3,2 C: "OO",4,2 C: "OO",2,0 }

@@ -1,0 +1,7 @@
+# Original Patina cage for the low-poly bevel baking fixture. Same face order.
+o Panel_cage
+v -1 -1 .35
+v 1 -1 .35
+v 1 1 .35
+v -1 1 .35
+f 1 2 3 4

@@ -1,0 +1,23 @@
+node_modules/
+dist/
+*.log
+*.pem
+*.tmp
+*.py[cod]
+__pycache__/
+.venv/
+.env
+.env.*
+*.key
+*.pfx
+*.p12
+.DS_Store
+Thumbs.db
+
+# Rebuildable downloads and local QA artifacts.
+/assets/starter/real-materials/
+/screenshots/*
+!/screenshots/10-advanced-bake.png
+/docs/*
+!/docs/SMART-MATERIAL-CATALOG.md
+!/docs/THIRD-PARTY-INVENTORY.md

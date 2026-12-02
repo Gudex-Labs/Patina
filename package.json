@@ -1,0 +1,32 @@
+{
+  "name": "gudex-patina",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "desktop/main/main.mjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "node scripts/preview.mjs",
+    "qa:assets": "node scripts/release-assets.mjs",
+    "qa:release": "node scripts/release-qa.mjs",
+    "qa:native": "electron tests/electron-release.mjs",
+    "build": "node scripts/build-windows.mjs",
+    "build:verify": "node scripts/verify-payload.mjs",
+    "release:plan": "node scripts/prepare-compiler-plan.mjs",
+    "qa:provenance": "node scripts/resource-audit.mjs",
+    "release:preflight": "node scripts/release-preflight.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.5.0"
+  },
+  "dependencies": {
+    "jpeg-js": "0.4.4",
+    "pngjs": "7.0.0"
+  },
+  "license": "MIT"
+}

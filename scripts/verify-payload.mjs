@@ -1,0 +1,5 @@
+// SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+// SPDX-License-Identifier: MIT
+
+import {readFile} from 'node:fs/promises';import {join} from 'node:path';import {root,approvedTerms,digest,readFinalLegal,finalLegalFiles} from './prepare-compiler-plan.mjs';import {verifyPayload,compareInventory} from './release-payload.mjs';
+const pkg=JSON.parse(await readFile(join(root,'package.json'),'utf8'));const target=join(root,'dist/win-unpacked');await verifyPayload(target,pkg.version);const expected=JSON.parse(await readFile(join(root,'dist/patina-payload-manifest.json'),'utf8'));const got=await compareInventory(target,expected);if(digest(await readFile(join(target,'resources/app/legal/TERMS.txt')))!==digest(await approvedTerms()))throw Error('PACKAGED_TERMS_MISMATCH');for(const name of finalLegalFiles)if(!(await readFile(join(target,'resources/app/legal',name))).equals(await readFinalLegal(root,name)))throw Error('PACKAGED_LEGAL_MISMATCH: '+name);console.log(`PASS: ${got.files.length} files, ${got.totalBytes} bytes, exact hashes. This is static verification, not native execution.`);

@@ -1,0 +1,10 @@
+PATINA — CC0 1.0 / ОТКАЗ ОТ ПРАВ НА ДВЕ МОДЕЛИ
+Patina 0.1.0 · Редакция / Revision 8 · 28.11.2026
+Климов Владислав Евгеньевич (Gudex) / Vladislav Evgenievich Klimov (Gudex)
+
+Я, Климов Владислав Евгеньевич (Gudex), как правообладатель в пределах принадлежащих мне прав, предоставляю только файлы mesh/patina-fbx-panel.fbx и mesh/uv-quad.ply по CC0 1.0 Universal в пользу общества в целом, для любого лица и любой цели. Отказ от прав по CC0 безотзывен в максимально допустимой законом степени. В пределах принадлежащих мне прав я отказываюсь от авторских и смежных прав в максимально допустимой законом степени; если отказ недействителен, применяется резервное лицензионное разрешение CC0. Ограничение отдельной продажи по ASSET-LICENSE.txt к этим двум моделям не применяется. Остальные файлы настоящим заявлением не охватываются.
+
+I, Vladislav Evgenievich Klimov (Gudex), as the rights holder to the extent of rights I hold, dedicate only mesh/patina-fbx-panel.fbx and mesh/uv-quad.ply under CC0 1.0 Universal for the benefit of the public at large, for any person and any purpose. The CC0 waiver is irrevocable to the fullest extent permitted by law. Copyright and related rights are waived to the fullest extent permitted by law, with the CC0 fallback licence where waiver is ineffective. The separate-resale restriction in ASSET-LICENSE.txt does not apply to these two meshes. No other files are covered by this declaration.
+
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Local copy: CC0-1.0.txt

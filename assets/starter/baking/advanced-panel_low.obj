@@ -1,0 +1,12 @@
+# Original Patina low-poly bevel baking fixture. Model units, +Z front.
+o Panel_low
+v -1 -1 0
+v 1 -1 0
+v 1 1 0
+v -1 1 0
+vt 0 0
+vt 1 0
+vt 1 1
+vt 0 1
+usemtl Panel
+f 1/1 2/2 3/3 4/4

@@ -1,0 +1,310 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "files": [
+    {
+      "path": "assets/brand/patina-256.png",
+      "sha256": "540e9d8950792ec1bbd63bd7f61068b986bb4d39cbff7d727ffd6278f6e0fc20",
+      "sizeBytes": 100177,
+      "category": "brand",
+      "license": "Brand / GPT Image; no blanket licence",
+      "evidence": "assets/brand/APPROVED-ICON.md; assets/brand/ICON-PROMPT.md"
+    },
+    {
+      "path": "assets/brand/patina-32.png",
+      "sha256": "79b09f822c0db53fdfb1efef7503b862b2c6d5c6dbf1d49a97352bb08c8a0d58",
+      "sizeBytes": 2654,
+      "category": "brand",
+      "license": "Brand / GPT Image; no blanket licence",
+      "evidence": "assets/brand/APPROVED-ICON.md; assets/brand/ICON-PROMPT.md"
+    },
+    {
+      "path": "assets/brand/patina.ico",
+      "sha256": "5199b83e9d17588376b361427a7843b6b907294a6c03ce30e848123c1f9f654e",
+      "sizeBytes": 147656,
+      "category": "brand",
+      "license": "Brand / GPT Image; no blanket licence",
+      "evidence": "assets/brand/APPROVED-ICON.md; assets/brand/ICON-PROMPT.md"
+    },
+    {
+      "path": "assets/brand/patina.png",
+      "sha256": "fb3b147b478ca062178e2d449505c4fc816ce83d0d34883dec68138e325da14c",
+      "sizeBytes": 1662978,
+      "category": "brand",
+      "license": "Brand / GPT Image; no blanket licence",
+      "evidence": "assets/brand/APPROVED-ICON.md; assets/brand/ICON-PROMPT.md"
+    },
+    {
+      "path": "assets/starter/baking/advanced-panel_cage.obj",
+      "sha256": "66ab543d6aef1078690812871c408d9f037dce0a11e6d165e25e729e7b0ddd0d",
+      "sizeBytes": 147,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "original OBJ headers; docs/STAGE10.md"
+    },
+    {
+      "path": "assets/starter/baking/advanced-panel_high.obj",
+      "sha256": "58af72dc9f89ccacad0a3a32d96a2231937f108e92a27b9f8340394eb512a3cd",
+      "sizeBytes": 252,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "original OBJ headers; docs/STAGE10.md"
+    },
+    {
+      "path": "assets/starter/baking/advanced-panel_low.obj",
+      "sha256": "73aa014b646c7057c93cded2cec8a9c1a9759b33be46f45d7102828365fb7db4",
+      "sizeBytes": 180,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "original OBJ headers; docs/STAGE10.md"
+    },
+    {
+      "path": "assets/starter/mesh/embedded.gltf",
+      "sha256": "dc1f4a320d190068ba245e7f34c98d995f55ab378823efb43cb43c5e284de7e3",
+      "sizeBytes": 1687,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/patina-fbx-panel.fbx",
+      "sha256": "576276b974cd08767ba496ce323fb7054559b6bbb78f8e60db71e2ef578d80e9",
+      "sizeBytes": 1022,
+      "category": "fixture",
+      "license": "CC0-1.0",
+      "evidence": "docs/STAGE13-3.md (FBX); embedded PLY comment (PLY); earlier independent grant retained"
+    },
+    {
+      "path": "assets/starter/mesh/two-material-cube.obj",
+      "sha256": "4e96611acb75ed8d2ba0c6f97bfe2a37d01dab62e8270a296ffadc7b1888c66a",
+      "sizeBytes": 797,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/two-material.bin",
+      "sha256": "8d1daff24fa68f3cb13ca88a915b8deefaace0eefd9c90e970431451a8cc0cb2",
+      "sizeBytes": 66,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/two-material.glb",
+      "sha256": "c1de753d0154c65b263fb2830f47922e83934c57099a2d746088e1a5ba25573c",
+      "sizeBytes": 888,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/two-material.gltf",
+      "sha256": "39471c662cf83205a8e73aaa8b3fd41f6dc9f3117831070f7613f37a9c365034",
+      "sizeBytes": 1578,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/two-udim.obj",
+      "sha256": "3b3f6a6ca42da0e4535f646645bd70bb1669ef9d9142d303ee42d63d42edd2e5",
+      "sizeBytes": 258,
+      "category": "fixture",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "scripts/generate-mesh-fixtures.mjs; original fixture comments; docs/STAGE13-ADVANCED-DOCUMENT.md"
+    },
+    {
+      "path": "assets/starter/mesh/uv-quad.ply",
+      "sha256": "45c8177548c8a4d48dcbf72e21888699d3152054b051d582b1168089a19da160",
+      "sizeBytes": 284,
+      "category": "fixture",
+      "license": "CC0-1.0",
+      "evidence": "docs/STAGE13-3.md (FBX); embedded PLY comment (PLY); earlier independent grant retained"
+    },
+    {
+      "path": "assets/starter/tools/catalog.json",
+      "sha256": "3a7598bd7eb93bb15a213e79ea1dc567054ac1ea13b50c17697a70d2092320e7",
+      "sizeBytes": 2294,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/hard-round.patbrush",
+      "sha256": "1556acb4aed408e80d226b9e7fb3f70c13c369053946a0f2cb67409235286185",
+      "sizeBytes": 7421,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/hard-round.png",
+      "sha256": "bd9f94993ff724e9ac173d0f841cacfa23c7cfd42f276e9bb18a338815faf749",
+      "sizeBytes": 5322,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/mask-black.patmask",
+      "sha256": "cb3e0768745020219c09446e6392c40e917c9f5d2150e8539127def463400f32",
+      "sizeBytes": 794,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/mask-gradient.patmask",
+      "sha256": "ac4d0affad16e1d0d639ee9ed52c394884d992a1f075da3c1d3e49211c53c812",
+      "sizeBytes": 824,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/mask-radial.patmask",
+      "sha256": "d2d98534a118697a44d05527f9cd42a3d6336057410e9057ea5f49524dacfcaf",
+      "sizeBytes": 5788,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/mask-white.patmask",
+      "sha256": "9e237d682453185a7470739254a53ac3ccb0763965346c7d47679218c59ef1b3",
+      "sizeBytes": 794,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/medium-round.patbrush",
+      "sha256": "0224735d450fe56f728793bb9907300f7f62337fb7d2b859a26ec6bacbb9601f",
+      "sizeBytes": 5947,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/medium-round.png",
+      "sha256": "f38d290606df17b7303df6af15e7650ca14699c244067a98b13afbd1f82e14f7",
+      "sizeBytes": 4215,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/soft-round.patbrush",
+      "sha256": "ae73755a05e1e5b54e1b52a8ef851753f70ba0f91fb1a5481cbdcaab5930d323",
+      "sizeBytes": 6329,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/soft-round.png",
+      "sha256": "dc078638f2e6ffe176413d68880e86b50a9e918a3668ac4a9e021fe2d936855b",
+      "sizeBytes": 4503,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/square.patbrush",
+      "sha256": "84e157432e93ed9924766106b07c8cd8989fcd2ffd6124486ed11c8b853c0f6a",
+      "sizeBytes": 1291,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/square.png",
+      "sha256": "f12615a2e70d3d280d2d7799c46ebdf867d1e543b701dd80e886f1fcb4863e6a",
+      "sizeBytes": 721,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/studio-neutral.hdr",
+      "sha256": "9d9ae9fe983b1ca2aa9e6837817f3edb65fea1c0194e7280dc7003310fc0317c",
+      "sizeBytes": 131121,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "assets/starter/tools/studio-rim.hdr",
+      "sha256": "71f1c0179966b1bacab475d18549547ea70767419d57406000c2a19202c3f640",
+      "sizeBytes": 131121,
+      "category": "utility",
+      "license": "ASSET-LICENSE.txt (subject to prior grants)",
+      "evidence": "docs/STAGE11-PBR-LIBRARY-HOTFIX.md; assets/starter/tools/catalog.json; preset provenance where present"
+    },
+    {
+      "path": "vendor/gudex-sdk/LICENSE",
+      "sha256": "b6c39ad76edc13f7aebcf2eca6ff8c66be01185edf6b64310fa29f375354cd14",
+      "sizeBytes": 1106,
+      "category": "vendor",
+      "license": "MIT",
+      "evidence": "vendor/gudex-sdk/LICENSE and package.json"
+    },
+    {
+      "path": "vendor/gudex-sdk/index.mjs",
+      "sha256": "b1404eb425ec0498a8e650e68fe123c793302326c0a778e959b8420bf8625de6",
+      "sizeBytes": 3678,
+      "category": "vendor",
+      "license": "MIT",
+      "evidence": "vendor/gudex-sdk/LICENSE and package.json"
+    },
+    {
+      "path": "vendor/gudex-sdk/package.json",
+      "sha256": "a9dc9d178c844f12ca224ca02b4c12c2262dd89b90c33d508bed9bac3bbc3323",
+      "sizeBytes": 250,
+      "category": "vendor",
+      "license": "MIT",
+      "evidence": "vendor/gudex-sdk/LICENSE and package.json"
+    },
+    {
+      "path": "vendor/gudex-sdk/timeouts.mjs",
+      "sha256": "34681e114264dd5d0385f7f8fe025b655ceaca2bf9c00d65155939b38b5010cd",
+      "sizeBytes": 597,
+      "category": "vendor",
+      "license": "MIT",
+      "evidence": "vendor/gudex-sdk/LICENSE and package.json"
+    },
+    {
+      "path": "vendor/gudex-sdk/wire.mjs",
+      "sha256": "fc59d1b69984f02343348506867630dc74982191be46aaa835ad5d639ea54ee1",
+      "sizeBytes": 2410,
+      "category": "vendor",
+      "license": "MIT",
+      "evidence": "vendor/gudex-sdk/LICENSE and package.json"
+    },
+    {
+      "path": "vendor/pako/LICENSE",
+      "sha256": "a04665b3b2de56c66730c1f720f528175739e4104f79073614aa611da1e85539",
+      "sizeBytes": 1104,
+      "category": "vendor",
+      "license": "MIT AND Zlib",
+      "evidence": "vendor/pako/LICENSE; vendor/pako/LICENSE-ZLIB.txt; upstream pako 1.0.11"
+    },
+    {
+      "path": "vendor/pako/LICENSE-ZLIB.txt",
+      "sha256": "976b1cf2dcf7d71ad4dd7799d30da84d19323983500e4bb123d0d5414db876b3",
+      "sizeBytes": 909,
+      "category": "vendor",
+      "license": "MIT AND Zlib",
+      "evidence": "vendor/pako/LICENSE; vendor/pako/LICENSE-ZLIB.txt; upstream pako 1.0.11"
+    },
+    {
+      "path": "vendor/pako/inflate.mjs",
+      "sha256": "5b5a7e123b32550f415663d0430ba18ff535670169c829e74081b8330bc21873",
+      "sizeBytes": 22852,
+      "category": "vendor",
+      "license": "MIT AND Zlib",
+      "evidence": "vendor/pako/LICENSE; vendor/pako/LICENSE-ZLIB.txt; upstream pako 1.0.11"
+    }
+  ]
+}

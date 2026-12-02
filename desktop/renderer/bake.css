@@ -1,0 +1,23 @@
+/* SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov) */
+/* SPDX-License-Identifier: MIT */
+
+dialog.bake-dialog { width:min(1000px,96vw); }
+.bake-dialog .dialogbody { display:grid; grid-template-columns:minmax(190px,240px) minmax(0,1fr); gap:14px; }
+.bake-settings { display:flex; flex-direction:column; min-width:0; gap:9px; }
+.bake-settings fieldset { margin:0; min-width:0; border:1px solid var(--border); border-radius:4px; padding:5px 8px; }
+.bake-settings legend { color:var(--muted); }
+.bake-settings fieldset label { display:flex; align-items:center; gap:5px; min-height:22px; }
+.bake-settings .bake-set-list { max-height:110px; overflow:auto; }
+.bake-settings input[type="number"] { width:78px; }
+.bake-settings .fieldrow { padding:4px 0; }
+.bake-evidence { min-width:0; display:flex; flex-direction:column; gap:8px; }
+.bake-preview-fields,.bake-previews { display:flex; min-width:0; gap:8px; }
+.bake-previews figure { min-width:0; flex:1; margin:0; border:1px solid var(--border); background:var(--input); border-radius:4px; overflow:hidden; }
+.bake-previews figcaption { border-bottom:1px solid var(--border); padding:5px 8px; color:var(--muted); }
+.bake-previews canvas { width:100%; height:auto; display:block; aspect-ratio:1; touch-action:none; }
+.bake-previews canvas[data-preview="uv"] { image-rendering:pixelated; }
+.bake-preview-fields select { max-width:54%; }
+.bake-evidence progress { width:100%; height:11px; accent-color:var(--accent); }
+.bake-evidence output { display:block; min-height:19px; overflow-wrap:anywhere; }
+.bake-log { color:var(--muted); white-space:pre-wrap; overflow-wrap:anywhere; min-height:5em; max-height:10em; overflow:auto; padding:6px; margin:0; border:1px solid var(--border); border-radius:4px; font:inherit; }
+@media (max-width:660px) { .bake-dialog .dialogbody { grid-template-columns:1fr; } }

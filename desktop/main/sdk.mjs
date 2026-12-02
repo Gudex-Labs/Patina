@@ -1,0 +1,17 @@
+// SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+// SPDX-License-Identifier: MIT
+
+import {GudexSdk} from '../../vendor/gudex-sdk/index.mjs';
+// Only main-process callers can use these fixed capabilities. No generic renderer RPC.
+export const sdkOperations=Object.freeze({status:'system.status',updates:'apps.checkUpdates',openPage:'apps.openPage',openUpdates:'apps.openUpdates',register:'projects.register',recent:'projects.recent',workspaces:'workspace.list',openWorkspace:'workspace.open',resources:'resources.list',importResource:'resources.import',notify:'notifications.send'});
+const grants={register:'projects.register',recent:'workspace.read',workspaces:'workspace.read',openWorkspace:'workspace.read',resources:'resources.read',importResource:'resources.read',notify:'notifications.send'};
+export function createSdk({client=new GudexSdk(),version='0.1.0',onStatus=()=>{},onSettings=()=>{},now=Date.now}={}){
+ let status='offline',started=false,closed=false,hello=null,inFlight=false,lastNotice=-Infinity,requests=[];
+ const lifetime=new AbortController();
+ function set(s){status=s;onStatus(s);}
+ function offline(){lifetime.abort();hello=null;set('offline');}
+ function preferences(data){if(!data||typeof data!=='object')return;const patch={};if(['ru','en'].includes(data.language))patch.locale=data.language;if([100,125,150,200].includes(data.zoom))patch.scale=data.zoom;if(Object.keys(patch).length)onSettings(patch);}
+ function can(op){return status==='connected'&&!!hello&&Object.hasOwn(sdkOperations,op)&&hello.methods.includes(sdkOperations[op])&&(!grants[op]||hello.permissions.includes(grants[op]));}
+ async function request(op,params={}){if(!can(op))throw Error('SDK_UNAVAILABLE');if(inFlight)throw Error('SDK_BUSY');const time=now();requests=requests.filter(t=>time-t<60000);if(requests.length>=60)throw Error('SDK_RATE_LIMIT');requests.push(time);inFlight=true;try{const value=await client.request(sdkOperations[op],params);if(!can(op))throw Error('SDK_UNAVAILABLE');return value;}catch(e){if(['TIMEOUT','UNAVAILABLE','INVALID_RESPONSE'].includes(e.code||e.message)){client.disconnect();offline();}throw e;}finally{inFlight=false;}}
+ return {signal:lifetime.signal,get status(){return status;},can,request,info(){return {status,launcherVersion:typeof hello?.launcherVersion==='string'?hello.launcherVersion.slice(0,64):null,operations:Object.keys(sdkOperations).filter(can)};},async notify(text){if(!can('notify')||inFlight||now()-lastNotice<30000)return false;lastNotice=now();try{await request('notify',{text});return true;}catch{return false;}},async start(){if(started||closed)return status;started=true;if(client.enabled===false)return status;set('connecting');client.on('disconnect',offline);try{const h=await client.connect();if(closed||status==='offline'){client.disconnect();return status;}if(h.app?.productId!=='patina'||h.app.version!==version||!Array.isArray(h.permissions)||!Array.isArray(h.methods))throw Error('Identity mismatch');hello=h;if(h.permissions.includes('settings.read')&&h.methods.includes('settings.get')){client.on('event',(name,data)=>{if(!closed&&hello&&name==='settings.changed')preferences(data);});try{if(h.methods.includes('system.subscribe'))await client.request('system.subscribe');const p=await client.request('settings.get');if(!closed&&hello)preferences(p);}catch(e){if(e.code!=='FORBIDDEN')throw e;}}if(!closed&&hello)set('connected');}catch{client.disconnect();offline();}return status;},close(){closed=true;client.disconnect();offline();}};
+}

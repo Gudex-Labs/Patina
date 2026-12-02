@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "productId": "patina",
+      "title": "Patina",
+      "description": "3D texture painting and PBR material editing.",
+      "version": "0.1.0",
+      "channel": "stable",
+      "changelog": "Initial release: 3D and UV painting, PBR materials, editable layers and masks, mesh map baking and PNG texture export.",
+      "source": "..",
+      "payload": "dist/win-unpacked",
+      "entryPoint": "Patina.exe",
+      "platform": "windows",
+      "architecture": "x64",
+      "packageType": "application",
+      "keyId": "release-1",
+      "inputs": [
+        "LICENSE",
+        "NOTICE",
+        "ASSET-LICENSE.txt",
+        "package.json",
+        "package-lock.json",
+        "desktop",
+        "packages",
+        "assets",
+        "vendor",
+        "scripts",
+        "tests",
+        "packaging"
+      ],
+      "lockFiles": [
+        "package-lock.json"
+      ],
+      "steps": [
+        {
+          "kind": "dependencies",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm ci"
+          ]
+        },
+        {
+          "kind": "audit",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm audit --audit-level=high"
+          ]
+        },
+        {
+          "kind": "test",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm run qa:release"
+          ]
+        },
+        {
+          "kind": "test",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm run qa:native"
+          ]
+        },
+        {
+          "kind": "licenses",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "node scripts/release-license-check.mjs"
+          ]
+        },
+        {
+          "kind": "build",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm run build"
+          ]
+        },
+        {
+          "kind": "smoke",
+          "command": "cmd.exe",
+          "args": [
+            "/d",
+            "/s",
+            "/c",
+            "npm run build:verify"
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "id": "patina-terms",
+          "revision": "8",
+          "title": "Patina Terms of Use and Licence Information",
+          "kind": "license",
+          "file": "packaging/legal/TERMS.txt",
+          "required": true
+        }
+      ],
+      "dependencies": [],
+      "permissions": [
+        "sdk-connect",
+        "sdk-settings-read",
+        "sdk-projects-register",
+        "sdk-workspace-read",
+        "sdk-resources-read",
+        "sdk-notifications-send"
+      ],
+      "media": [
+        {
+          "role": "icon",
+          "file": "assets/brand/patina.png"
+        }
+      ]
+    }
+  ]
+}

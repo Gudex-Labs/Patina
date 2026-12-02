@@ -1,0 +1,12 @@
+{
+  "format": "gudex.patina",
+  "version": 1,
+  "id": "90abf196-2ac3-4c86-98f4-5f9408d2dbd6",
+  "metadata": {
+    "name": "Material Study",
+    "resolution": 2048,
+    "normalConvention": "opengl"
+  },
+  "mesh": null,
+  "textureSets": []
+}

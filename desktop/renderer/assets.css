@@ -1,0 +1,33 @@
+/* SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov) */
+/* SPDX-License-Identifier: MIT */
+
+.asset-pane { display:flex; flex-direction:column; gap:7px; }
+.asset-controls { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4px; }
+.asset-controls input[type=search] { grid-column:1/-1; width:100%; }
+.asset-controls select { width:100%; }
+.asset-controls input[type=range] { width:100%; padding:0; }
+.asset-controls button { overflow:hidden; text-overflow:ellipsis; border-color:var(--border); }
+.asset-controls button[aria-pressed=true] { background:var(--select); color:var(--text); }
+.asset-notice { font-size:11px; margin:0; color:var(--muted); overflow-wrap:anywhere; }
+.asset-notice:empty { display:none; }
+.asset-results { display:grid; grid-template-columns:repeat(auto-fill,minmax(var(--asset-thumbnail),1fr)); gap:6px; align-content:start; }
+.asset-results[data-view=list] { grid-template-columns:1fr; }
+.asset-results .notice { grid-column:1/-1; margin:4px 0; }
+.asset-card { position:relative; min-width:0; align-self:start; }
+.asset-preview { width:100%; background:var(--input); border:1px solid var(--border); min-width:0; padding:3px; display:grid; gap:4px; justify-items:center; }
+.asset-preview img { display:block; width:100%; height:var(--asset-thumbnail); object-fit:contain; min-width:0; pointer-events:none; }
+.asset-preview span { width:100%; overflow:hidden; text-overflow:ellipsis; text-align:center; font-size:11px; }
+.asset-favorite { position:absolute; top:2px; right:2px; padding:0 4px; min-height:22px; background:var(--input); }
+.asset-favorite[aria-pressed=true] { color:var(--accent); }
+.asset-results[data-view=list] .asset-preview { grid-template-columns:36px 1fr; align-items:center; padding-right:30px; }
+.asset-results[data-view=list] .asset-preview img { height:32px; }
+.asset-results[data-view=list] .asset-preview span { text-align:left; }
+.asset-field { display:grid; grid-template-columns:minmax(95px,1fr) 2fr; align-items:center; gap:8px; padding:5px 0; }
+.asset-field[hidden] { display:none; }
+.asset-field input,.asset-field select { width:100%; }
+.asset-dialog .dialogfoot { flex-wrap:wrap; }
+.asset-facts { display:grid; grid-template-columns:110px 1fr; gap:5px 8px; margin:0; }
+.asset-facts dt { color:var(--muted); }
+.asset-facts dd { margin:0; overflow-wrap:anywhere; }
+.classic .asset-controls { grid-template-columns:repeat(5,minmax(0,1fr)); }
+.classic .asset-controls input[type=search] { grid-column:auto; }

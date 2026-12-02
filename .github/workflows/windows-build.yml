@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+# SPDX-License-Identifier: MIT
+
+name: Windows build
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  package:
+    runs-on: windows-2025
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - run: npm ci --no-audit --no-fund
+      - run: ./.github/scripts/package-windows.ps1
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Patina-Windows-x64
+          path: dist/github-windows/
+          if-no-files-found: error

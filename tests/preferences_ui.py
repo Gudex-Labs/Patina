@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+# SPDX-License-Identifier: MIT
+
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+from ui_bundle import bundle
+import os
+root=Path(__file__).resolve().parents[1]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path=os.environ.get('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox']);page=b.new_page(viewport={'width':1280,'height':720});page.set_default_timeout(4000);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ page.set_content('<div id="app"></div><dialog id="modal"></dialog>');page.add_style_tag(content=(root/'desktop/renderer/styles.css').read_text());page.add_style_tag(content=(root/'desktop/renderer/assets.css').read_text());page.evaluate('()=>{window.testStore=new Map();Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>testStore.get(k)??null,setItem:(k,v)=>testStore.set(k,v)}})}');page.evaluate('(async()=>{'+bundle(root)+'})()');page.locator('.workspace-frame').wait_for()
+ def open_prefs():page.locator('[data-action=prefs]').first.click();page.locator('.preferences-dialog').wait_for()
+ def tab(n):page.locator('[data-pref-tab='+n+']').click()
+ open_prefs();page.locator('#pref-new-resolution').select_option('4096');page.locator('#pref-new-normal').select_option('directx');tab('keys');page.locator('#key-prefs').focus();page.keyboard.press('Control+O');assert 'уже назначено' in page.locator('.pref-error').inner_text();assert page.locator('#key-prefs').input_value()=='Ctrl+,'
+ page.keyboard.press('Control+K');assert page.locator('#key-prefs').input_value()=='Ctrl+K';tab('brush');page.locator('#pref-brush-size').fill('72');tab('workspace');page.locator('#pref-left').fill('999');page.locator('[data-action=apply-prefs]').click();assert page.locator('#modal').is_visible();page.locator('#pref-left').fill('280');page.locator('[data-action=apply-prefs]').click();page.locator('#modal').wait_for(state='hidden');s=page.evaluate('JSON.parse(testStore.get("patina-preview-settings"))');assert s['brush']['size']==72 and s['shortcuts']['prefs']=='Ctrl+K' and s['left']==280 and s['newProject']=={'resolution':4096,'normalConvention':'directx'},s
+ page.locator('body').click(position={'x':500,'y':200});page.keyboard.press('Control+K');page.locator('.preferences-dialog').wait_for();tab('brush');inp=page.locator('#pref-brush-size');assert inp.input_value()=='72';box=inp.bounding_box();page.keyboard.down('Alt');page.mouse.move(box['x']+20,box['y']+10);page.mouse.down();page.mouse.move(box['x']+50,box['y']+10,steps=3);page.mouse.up();page.keyboard.up('Alt');assert inp.input_value()=='82',inp.input_value();page.keyboard.press('Escape');page.locator('#modal').wait_for(state='hidden');open_prefs();tab('brush');assert page.locator('#pref-brush-size').input_value()=='72';page.locator('[data-pref-reset-brush]').click();assert page.locator('#pref-brush-size').input_value()=='48';tab('keys');page.locator('[data-pref-reset-keys]').click();assert page.locator('#key-prefs').input_value()=='Ctrl+,';page.locator('[data-action=apply-prefs]').click();page.locator('#modal').wait_for(state='hidden');assert not errors,errors;b.close();print('PASS: preferences tabs, shortcut capture/conflicts, numeric validation/scrub, apply/cancel, default reset and persistence.')

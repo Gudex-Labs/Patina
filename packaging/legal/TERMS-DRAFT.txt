@@ -1,0 +1,536 @@
+PATINA — УСЛОВИЯ ИСПОЛЬЗОВАНИЯ И СВЕДЕНИЯ О ЛИЦЕНЗИЯХ
+Patina 0.1.0 · Редакция 8 · 28.11.2026
+
+1. Программа
+Patina — бесплатный редактор 3D-текстур и PBR-материалов. Разработчик: Климов Владислав Евгеньевич (Gudex), Республика Беларусь. Контакт: help@gudex.ru. Сайт: https://labs.gudex.ru/.
+
+2. Лицензии
+Собственный программный код и сопутствующая документация предоставляются по MIT License (LICENSE). Можно использовать, изменять, распространять и продавать копии, сохраняя уведомление об авторском праве и текст MIT. Аккаунт и принятие дополнительных условий для получения прав по MIT не требуются. Сторонние компоненты и ресурсы сохраняют свои лицензии.
+
+3. Графические ресурсы и результаты
+Вы сохраняете принадлежащие вам права на проекты и результаты; Gudex не получает их из-за использования программы. Можно продавать созданные текстуры, игры и другие результаты без отчислений Gudex при соблюдении прав на исходные материалы. Материалы ambientCG и отдельно предоставленные CC0-модели свободны по CC0 1.0. Собственные графические ресурсы регулируются ASSET-LICENSE.txt только в пределах имеющихся прав. Например, продавать игру с использованием кисти или платную модификацию Patina с рабочей библиотекой можно; продавать сам набор собственных кистей как отдельную библиотеку нельзя без разрешения. Это ограничение не применяется к CC0 и MIT. Иконка создана с GPT Image; на автоматически созданные элементы не заявляется исключительное авторское право лишь по факту генерации.
+
+4. Название и логотип
+MIT не предоставляет отдельной лицензии на фирменные обозначения. Название Patina можно использовать для указания происхождения и совместимости. Не создавайте ложного впечатления об официальном происхождении, одобрении или поддержке модификации Gudex. Мы не заявляем о регистрации названия или логотипа Patina в качестве товарного знака. Это правило защищает от введения в заблуждение и не ограничивает права по MIT.
+
+5. Загрузка через Gudex Labs
+Официальная версия распространяется бесплатно. Лаунчер перед установкой проверяет подписанный пакет и просит подтвердить обязательный документ выпуска; подтверждение фиксируется на устройстве. Оно означает ознакомление с условиями загрузки и применимыми лицензиями, а не отдельное разрешение на MIT-код и не согласие на обработку персональных данных. Отказ прекращает установку через лаунчер, но не лишает прав по MIT. Patina может работать отдельно; SDK-сеанс необязателен. Ресурсы каталога Gudex Labs предоставляются по лицензии, указанной на странице соответствующего ресурса. Если лицензия не указана, не считайте ресурс свободно лицензированным. Если считаете, что ресурс нарушает ваши права, напишите на help@gudex.ru с указанием ресурса и оснований обращения.
+
+6. Ответственность и связь
+Программа предоставляется в имеющемся виде согласно MIT; обязательные права и гарантии, которые нельзя исключить по закону, сохраняются. Сохраняйте резервные копии проектов. К официальному распространению Gudex применяется право Республики Беларусь с учётом обязательных норм применимого права. Вопросы: help@gudex.ru. При расхождении языковых версий применяется русский текст, если обязательные нормы не требуют иного. Это не меняет оригиналы самостоятельных лицензий.
+
+──────────────── ENGLISH ────────────────
+PATINA — TERMS OF USE AND LICENCE INFORMATION
+Patina 0.1.0 · Revision 8 · 28 November 2026
+
+1. The application
+Patina is a free 3D texture and PBR material editor. Developer: Vladislav Evgenievich Klimov (Gudex), Belarus. Contact: help@gudex.ru. Website: https://labs.gudex.ru/.
+
+2. Licences
+Patina-owned software and associated documentation are licensed under the MIT License (LICENSE). Use, modification, redistribution and sale are permitted subject to retaining its copyright and permission notice. MIT rights do not require an account or acceptance of extra terms. Third-party components and assets retain their own licences.
+
+3. Assets and outputs
+You retain the rights you hold in projects and outputs; Gudex acquires no rights merely because you use Patina. You may sell textures, games and other outputs without royalties to Gudex, subject to rights in source materials. ambientCG assets and independently granted CC0 meshes are available under CC0 1.0. Owned graphics are governed by ASSET-LICENSE.txt only to the extent rights are held. For example, selling a game made with a brush or a paid Patina fork with its functional asset library is allowed; selling the covered brushes as a separate paid library requires permission. This restriction does not apply to CC0 or MIT. The icon was generated with GPT Image; exclusive copyright in automatically generated elements is not claimed solely because they were generated.
+
+4. Name and logo
+MIT does not grant a separate brand licence. The Patina name may be used to identify origin or compatibility. Do not misrepresent a modification as officially issued, endorsed or supported by Gudex. We do not claim that the Patina name or logo is a registered trademark. This rule addresses misleading use and does not restrict MIT rights.
+
+5. Download through Gudex Labs
+The official version is free. Before installation, the launcher verifies the signed package and asks for confirmation of the required release document, recorded locally. This acknowledges the download terms and applicable licences; it is neither an extra grant of MIT rights nor consent to personal data processing. Declining stops installation through the launcher without removing MIT rights. Patina can run independently; the SDK session is optional. Catalogue resources are subject to the licence stated on each resource page. If no licence is stated, do not assume the resource is freely licensed. If you believe a resource infringes your rights, email help@gudex.ru with the resource identifier and grounds for your claim.
+
+6. Liability and contact
+The application is supplied as is under MIT, subject to mandatory non-waivable rights and warranties. Keep backups of projects. Official Gudex distribution is governed by Belarusian law subject to mandatory applicable law. Questions: help@gudex.ru. In case of discrepancy, the Russian text prevails unless mandatory law requires otherwise. This does not change independent original licences.
+
+PATINA — ПОЛИТИКА КОНФИДЕНЦИАЛЬНОСТИ
+Patina 0.1.0 · Редакция 8 · 28.11.2026
+
+1. Кто отвечает за данные
+Климов Владислав Евгеньевич (Gudex), физическое лицо, Республика Беларусь. Контакт: help@gudex.ru. Почтовый адрес для письменных заявлений предоставляется по запросу на этот адрес электронной почты. Политика описывает Patina, связанные с ней функции лаунчера Gudex Labs, загрузку и поддержку.
+
+2. Данные на вашем устройстве
+Patina хранит проекты, модели, текстуры, настройки, недавние файлы, резервные копии и данные восстановления локально. Аккаунт не нужен. Приложение не отправляет проекты или телеметрию на сервер Gudex. При запуске через Gudex Labs можно разрешить локальный SDK-сеанс. Patina и лаунчер обмениваются настройками, идентификаторами, названиями проектов, списками локальных ресурсов и рабочих пространств, а также уведомлениями. Добавление проекта в список лаунчера (локально) по вашему подтверждению сохраняет его название, метку и выбранную группу в локальном хранилище лаунчера; файл проекта и путь к нему не передаются при добавлении. Сведения об установках и подтверждённых документах тоже хранятся на устройстве. Доступ SDK можно отключить. Локальные данные можно удалить в приложении, лаунчере или из соответствующих файлов после их закрытия.
+
+3. Интернет и загрузки
+Лаунчер обращается к API Gudex Labs за каталогом, новостями, документацией, изображениями, лицензиями, ключами проверки подписи и сведениями о версиях, а при скачивании получает файлы. Проверка обновлений из Patina выполняется через лаунчер. Запросы каталога могут содержать поисковый текст, категорию, параметры страниц и идентификаторы публичных продуктов. При обращении к серверу обрабатываются IP-адрес, время, запрошенный URL, заголовки и другие технические данные, необходимые для доставки, диагностики и безопасности. Не вводите личные сведения в поиск. Регистрация пользователей, рекламная аналитика и телеметрия не предусмотрены. Cloudflare Web Analytics для gudex.ru отключена. Защитные технические cookies Cloudflare могут использоваться при проверках безопасности.
+
+4. Почтовая поддержка
+Если вы пишете на help@gudex.ru, обрабатываются адрес отправителя, содержание письма, вложения и сведения, необходимые для ответа. Цели — рассмотрение обращения, устранение ошибок, исполнение законных требований и защита прав. Не отправляйте лишние личные данные. Обращение закрывается после решения вопроса или 30 дней без активности; переписка удаляется в течение 90 дней после закрытия, если закон не требует более раннего удаления или дальнейшего хранения. Сроки хранения технических журналов и резервных копий определяются провайдерами и не совпадают обязательно со сроком хранения переписки.
+
+5. Провайдеры и передача данных
+Сайт, API и почта используют ООО «Бегет» (Россия), https://beget.com/ru/; защита и доставка веб-трафика — Cloudflare, Inc. (США), международная сеть, https://www.cloudflare.com/privacypolicy/. Cloudflare обрабатывает технические данные и проходящие через его сеть запросы; почтовый обмен не проксируется через CDN. Данные могут обрабатываться в России, США и других странах. В странах с иным уровнем защиты возможны ограничения правовой защиты и доступ иностранных органов. Технические данные обрабатываются на основаниях, предусмотренных законодательством Республики Беларусь о защите персональных данных. Передача в страны без надлежащего уровня защиты допускается только при наличии предусмотренного законом основания. Установка программы и чтение политики не являются согласием на обработку или передачу данных.
+
+6. Ваши права
+Вы можете запросить сведения об обработке, исправление, прекращение обработки и удаление данных, сведения о передаче третьим лицам, отозвать согласие (если обработка основана на нём) и обжаловать действия оператора. Напишите на help@gudex.ru для получения информации о порядке подачи заявления и адреса; официальные заявления принимаются в форме, установленной законом. Ответы предоставляются в установленные законом сроки. Орган по защите данных: НЦЗПД Республики Беларусь, https://cpd.by/. Применимые обязательные права других стран сохраняются. При расхождении языковых версий применяется русский текст, если обязательные нормы не требуют иного.
+
+
+7. Изменения
+Актуальная редакция публикуется на https://labs.gudex.ru/legal/patina/privacy/. Существенные изменения применяются к новым версиям программы и будущей обработке; если закон требует нового согласия, оно запрашивается отдельно.
+
+──────────────── ENGLISH ────────────────
+PATINA — PRIVACY POLICY
+Patina 0.1.0 · Revision 8 · 28 November 2026
+
+1. Controller
+Vladislav Evgenievich Klimov (Gudex), an individual in Belarus. Contact: help@gudex.ru. The postal address for written requests is available on request by email. This policy covers Patina, related Gudex Labs launcher functions, downloads and support.
+
+2. Data on your device
+Patina stores projects, models, textures, settings, recent files, backups and recovery data locally. No account is needed. Patina does not send projects or telemetry to Gudex servers. When launched through Gudex Labs you may enable a local SDK session. Patina and the launcher exchange settings, identifiers, project names, local resource and workspace lists and notifications. Adding a project to the launcher list locally, when confirmed by you, records the name, tag and selected group in the launcher's local store; the project file and its path are not sent during this operation. Installation and document-confirmation records also stay on the device. SDK access can be disabled. Local data can be removed in the application, launcher or relevant local files after closing the applications.
+
+3. Internet and downloads
+The launcher accesses the Gudex Labs API for catalogues, news, documentation, images, licences, signature verification keys and version information, and retrieves files when downloading. Update checks from Patina are handled by the launcher. Catalogue requests may contain search text, categories, pagination and public product identifiers. Server requests involve IP addresses, time, requested URL, headers and other technical data needed for delivery, troubleshooting and security. Do not enter personal information in search. User accounts, advertising analytics and application telemetry are not provided. Cloudflare Web Analytics for gudex.ru is disabled. Cloudflare security cookies may be used during security checks.
+
+4. Email support
+If you email help@gudex.ru, your email address, message, attachments and information needed to reply are processed to handle enquiries, fix issues, meet legal requirements and protect rights. Do not send unnecessary personal information. Enquiries are closed when resolved or after 30 days of inactivity; correspondence is deleted within 90 days after closure unless law requires earlier deletion or longer retention. Retention periods for provider logs and backups are set by the providers and may differ from correspondence retention.
+
+5. Providers and transfers
+The website, API and email use Beget LLC (Russia), https://beget.com/ru/. Web traffic protection and delivery use Cloudflare, Inc. (United States), a global network, https://www.cloudflare.com/privacypolicy/. Cloudflare processes technical data and requests passing through its network; email traffic is not proxied through the CDN. Data may be processed in Russia, the United States and other countries. Countries with different protection standards may offer more limited remedies or allow access by foreign authorities. Technical data must be processed on grounds provided by Belarusian personal data protection law. Transfers to countries without adequate protection are permitted only on a ground provided by that law. Installing the application or reading this policy does not constitute consent to processing or transfers.
+
+6. Your rights
+You may request information about processing, correction, cessation and deletion, information about disclosures to third parties, withdraw consent where applicable and complain about the controller's actions. Email help@gudex.ru for the procedure and postal address; formal requests are accepted in the form required by law. Responses are provided within statutory deadlines. Belarusian supervisory authority: https://cpd.by/. Other mandatory rights under applicable law remain available. In case of discrepancy, the Russian text prevails unless mandatory law requires otherwise.
+
+7. Changes
+The current version is published at https://labs.gudex.ru/legal/patina/privacy/. Material changes apply to new application versions and future processing; where the law requires renewed consent, it is requested separately.
+
+MIT License
+
+Copyright (c) 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+PATINA — ЛИЦЕНЗИЯ СОБСТВЕННЫХ ГРАФИЧЕСКИХ РЕСУРСОВ
+Версия 1.0 | Patina 0.1.0 | Пакет документов: редакция 8
+Правообладатель: Климов Владислав Евгеньевич (Gudex), Республика Беларусь.
+Контакт: help@gudex.ru.
+
+1. Область действия
+Лицензия распространяется только на принадлежащие правообладателю самостоятельные графические ресурсы Patina, поставляемые в assets/starter/mesh/, assets/starter/baking/ и assets/starter/tools/, в той мере, в какой правообладатель вправе их лицензировать. Программный код, алгоритмы генерации, сопутствующая программная документация и иные материалы, уже предоставленные по MIT, не подпадают под ограничение настоящей лицензии. Модели patina-fbx-panel.fbx и uv-quad.ply, ранее предоставленные по CC0, остаются CC0 (assets/starter/CC0-MESHES.txt). Автоматически созданные элементы охватываются только в той мере, в какой существуют и принадлежат правообладателю соответствующие права. Сторонние ресурсы и материалы ambientCG (CC0 1.0), в том числе в assets/starter/real-materials/, сохраняют собственные лицензии. Иконки, логотипы и фирменные обозначения Gudex и Patina не предоставляются для самостоятельного использования в качестве чужого бренда по настоящей лицензии.
+
+2. Разрешение
+Правообладатель предоставляет неисключительное безвозмездное разрешение на весь срок действия принадлежащих ему имущественных прав, без территориальных ограничений, на использование, воспроизведение, изменение и включение указанных ресурсов в личные, учебные и коммерческие проекты; публикацию, распространение, передачу клиентам и продажу таких проектов и результатов. Плата, отчисления и обязательное указание Gudex в пользовательских результатах не требуются. Разрешено включать ресурсы в официальные или модифицированные сборки Patina и распространять их вместе с такими сборками, в том числе платно, если ресурсы предназначены для работы редактора, а не отдельной продажи библиотеки. Разрешено безвозмездное отдельное распространение собственных ресурсов с сохранением текста данной лицензии и сведений об их происхождении. Это не отменяет самостоятельные условия третьих лиц.
+
+3. Ограничение отдельной перепродажи
+Лицензия не предоставляет права продавать или за плату предоставлять исходные собственные графические ресурсы Patina либо их переработанные версии как самостоятельные ресурсы, наборы кистей, моделей, масок, HDR-окружений или библиотеку, в том числе в составе набора, основная ценность которого состоит в доступе к этим ресурсам для повторного использования. Ограничение действует и при переименовании, изменении формата или незначительной переработке. Например, платный редактор с рабочей библиотекой или игра с готовыми текстурами разрешены; платный ZIP с набором этих собственных кистей для повторного использования требует разрешения. Для такой продажи требуется отдельное разрешение правообладателя. Ограничение не относится к продаже пользовательских творческих результатов (например, текстур, моделей, игр, визуализаций), созданных с использованием ресурсов, если продажа не служит способом отдельной перепродажи самих ресурсов. Оно не ограничивает права по MIT, CC0 или иным независимо применимым лицензиям и не отменяет ранее законно предоставленные права.
+
+4. Дополнительные положения
+При распространении самих лицензируемых ресурсов сохраните данный текст лицензии. Правила использования названия и логотипа изложены отдельно в условиях использования. Лицензия не предоставляет прав на чужие товарные знаки, персональные данные или иные права третьих лиц. Ресурсы предоставляются в имеющемся виде, без дополнительных гарантий; обязательные нормы закона и права, которые нельзя исключить соглашением, сохраняются. Пользователь сохраняет принадлежащие ему права на свои результаты. Вопросы отдельной перепродажи и происхождения ресурсов направляйте на help@gudex.ru.
+
+English scope summary (informative; the Russian text above contains the grant):
+Patina-owned standalone starter graphics may be used in personal and commercial work, modified, included in and sold with creative outputs, and distributed with Patina (including paid modified distributions). Free separate redistribution with this notice is permitted. Standalone paid resale of the covered resources or resource libraries requires separate permission. MIT software, CC0 assets, independently licensed third-party assets and branding are outside this restriction. No royalties or attribution in creative outputs are required under this grant. All mandatory legal rights remain unaffected.
+
+PATINA — OWNED GRAPHIC ASSETS LICENCE (English informational translation)
+Version 1.0 | Patina 0.1.0 | Document package revision 8. Licensor: Vladislav Evgenievich Klimov (Gudex), Belarus; help@gudex.ru.
+1. Scope: only standalone owned graphics in assets/starter/mesh/, assets/starter/baking/ and assets/starter/tools/ to the extent rights are held. The previously CC0-granted patina-fbx-panel.fbx and uv-quad.ply remain CC0 (assets/starter/CC0-MESHES.txt). Automatically generated elements are covered only to the extent relevant rights exist and are held by the licensor. Software, generation algorithms, software documentation and other MIT materials are excluded, as are independent third-party and ambientCG CC0 assets. Icons, logos and branding are not granted for use as another party's brand.
+2. Grant: non-exclusive, royalty-free worldwide permission for the duration of the licensor's economic rights to use, reproduce, modify and incorporate resources into personal, educational and commercial projects, publish, distribute, deliver and sell such projects and outputs without fees, royalties or required Gudex attribution in outputs. Distribution with official or modified Patina builds, including paid builds, is allowed where resources serve editor functionality rather than separate library sale. Free standalone redistribution is allowed with this licence and provenance. Third-party terms remain applicable.
+3. Separate resale: no right to sell or provide for payment the covered source resources or modified versions as standalone assets, brush/model/mask/HDR sets or libraries, including bundles whose main value is access to reusable resources. Renaming, format conversion or minor modifications do not remove this restriction. For example, a paid editor with its functional library or a game with finished textures is allowed; a paid ZIP of the covered reusable brushes requires permission. Separate permission is required. Selling creative outputs such as textures, models, games or visualisations is permitted if not a means of separate asset resale. MIT, CC0, independent licences and previously lawful grants remain unaffected.
+4. Preserve this licence when distributing licensed resources. Name and logo usage is described separately in the terms of use. No third-party trademark, personal data or other rights are granted. Assets are provided as is without extra warranties, subject to mandatory law and non-waivable rights. Users retain rights they hold in outputs. Contact help@gudex.ru regarding resale or provenance. The original Russian grant governs.
+
+PATINA — СТОРОННИЕ КОМПОНЕНТЫ И РЕСУРСЫ
+Patina 0.1.0 · Редакция 8 · 28.11.2026
+
+Electron 45.5.0 — MIT; Chromium и другие встроенные компоненты: LICENSE и LICENSES.chromium.html в корне дистрибутива.
+pngjs 7.0.0 — MIT; resources/app/node_modules/pngjs/.
+jpeg-js 0.4.4 — BSD-3-Clause (пакет); декодер jpgjs — Apache-2.0, Copyright 2011 notmasteryet; кодировщик — BSD-3-Clause, Copyright (c) 2008 Adobe Systems Incorporated. Оригинальные уведомления сохранены в LICENSE и lib/decoder.js, lib/encoder.js пакета. Полный Apache-2.0 приведён ниже.
+Gudex SDK JavaScript 1.0.0 — MIT; resources/app/vendor/gudex-sdk/LICENSE.
+Pako inflate 1.0.11 — MIT AND Zlib; resources/app/vendor/pako/LICENSE и LICENSE-ZLIB.txt.
+ambientCG — CC0 1.0 Universal; https://docs.ambientcg.com/license/; происхождение в каталоге материалов. Модели patina-fbx-panel.fbx и uv-quad.ply также предоставлены по CC0 (assets/starter/CC0-MESHES.txt; полный текст CC0: assets/starter/CC0-1.0.txt). Остальные собственные ресурсы — ASSET-LICENSE.txt в пределах имеющихся прав; иконка — GPT Image, отдельный режим бренда.
+Рендерер — собственный WebGL2-код Patina, интерфейс использует системные шрифты (Segoe UI и system-ui) и встроенные SVG; отдельные пакеты рендерера, шрифтов и иконок не поставляются.
+Blender и Python не входят в дистрибутив; отдельно установленные инструменты имеют свои лицензии. Импортируемые ресурсы сохраняют собственные условия.
+
+──────────────── ENGLISH ────────────────
+PATINA — THIRD-PARTY COMPONENTS AND ASSETS
+Patina 0.1.0 · Revision 8 · 28 November 2026
+
+Electron 45.5.0 — MIT; Chromium and other bundled components: LICENSE and LICENSES.chromium.html at distribution root.
+pngjs 7.0.0 — MIT; resources/app/node_modules/pngjs/.
+jpeg-js 0.4.4 — BSD-3-Clause (package); jpgjs decoder — Apache-2.0, Copyright 2011 notmasteryet; encoder — BSD-3-Clause, Copyright (c) 2008 Adobe Systems Incorporated. Original notices remain in the package LICENSE and lib/decoder.js, lib/encoder.js. Full Apache-2.0 text follows.
+Gudex SDK JavaScript 1.0.0 — MIT; resources/app/vendor/gudex-sdk/LICENSE.
+Pako inflate 1.0.11 — MIT AND Zlib; resources/app/vendor/pako/LICENSE and LICENSE-ZLIB.txt.
+ambientCG — CC0 1.0 Universal; https://docs.ambientcg.com/license/; provenance in material catalogue. patina-fbx-panel.fbx and uv-quad.ply are also CC0 (assets/starter/CC0-MESHES.txt; full CC0 text: assets/starter/CC0-1.0.txt). Other owned assets: ASSET-LICENSE.txt to the extent rights are held; icon: GPT Image, separate branding rules.
+Rendering uses Patina WebGL2 code; the UI uses system fonts (Segoe UI and system-ui) and inline SVG. No separate renderer, font or icon packages are distributed.
+Blender and Python are not bundled; separately installed tools have their own licences. Imported assets retain their own terms.
+
+JPEG DECODER — APACHE LICENSE 2.0
+Copyright 2011 notmasteryet
+https://github.com/jpeg-js/jpeg-js/tree/v0.4.4
+
+
+                                 Apache License
+                           Version 2.0, January 2004
+                        http://www.apache.org/licenses/
+
+   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+   1. Definitions.
+
+      "License" shall mean the terms and conditions for use, reproduction,
+      and distribution as defined by Sections 1 through 9 of this document.
+
+      "Licensor" shall mean the copyright owner or entity authorized by
+      the copyright owner that is granting the License.
+
+      "Legal Entity" shall mean the union of the acting entity and all
+      other entities that control, are controlled by, or are under common
+      control with that entity. For the purposes of this definition,
+      "control" means (i) the power, direct or indirect, to cause the
+      direction or management of such entity, whether by contract or
+      otherwise, or (ii) ownership of fifty percent (50%) or more of the
+      outstanding shares, or (iii) beneficial ownership of such entity.
+
+      "You" (or "Your") shall mean an individual or Legal Entity
+      exercising permissions granted by this License.
+
+      "Source" form shall mean the preferred form for making modifications,
+      including but not limited to software source code, documentation
+      source, and configuration files.
+
+      "Object" form shall mean any form resulting from mechanical
+      transformation or translation of a Source form, including but
+      not limited to compiled object code, generated documentation,
+      and conversions to other media types.
+
+      "Work" shall mean the work of authorship, whether in Source or
+      Object form, made available under the License, as indicated by a
+      copyright notice that is included in or attached to the work
+      (an example is provided in the Appendix below).
+
+      "Derivative Works" shall mean any work, whether in Source or Object
+      form, that is based on (or derived from) the Work and for which the
+      editorial revisions, annotations, elaborations, or other modifications
+      represent, as a whole, an original work of authorship. For the purposes
+      of this License, Derivative Works shall not include works that remain
+      separable from, or merely link (or bind by name) to the interfaces of,
+      the Work and Derivative Works thereof.
+
+      "Contribution" shall mean any work of authorship, including
+      the original version of the Work and any modifications or additions
+      to that Work or Derivative Works thereof, that is intentionally
+      submitted to Licensor for inclusion in the Work by the copyright owner
+      or by an individual or Legal Entity authorized to submit on behalf of
+      the copyright owner. For the purposes of this definition, "submitted"
+      means any form of electronic, verbal, or written communication sent
+      to the Licensor or its representatives, including but not limited to
+      communication on electronic mailing lists, source code control systems,
+      and issue tracking systems that are managed by, or on behalf of, the
+      Licensor for the purpose of discussing and improving the Work, but
+      excluding communication that is conspicuously marked or otherwise
+      designated in writing by the copyright owner as "Not a Contribution."
+
+      "Contributor" shall mean Licensor and any individual or Legal Entity
+      on behalf of whom a Contribution has been received by Licensor and
+      subsequently incorporated within the Work.
+
+   2. Grant of Copyright License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      copyright license to reproduce, prepare Derivative Works of,
+      publicly display, publicly perform, sublicense, and distribute the
+      Work and such Derivative Works in Source or Object form.
+
+   3. Grant of Patent License. Subject to the terms and conditions of
+      this License, each Contributor hereby grants to You a perpetual,
+      worldwide, non-exclusive, no-charge, royalty-free, irrevocable
+      (except as stated in this section) patent license to make, have made,
+      use, offer to sell, sell, import, and otherwise transfer the Work,
+      where such license applies only to those patent claims licensable
+      by such Contributor that are necessarily infringed by their
+      Contribution(s) alone or by combination of their Contribution(s)
+      with the Work to which such Contribution(s) was submitted. If You
+      institute patent litigation against any entity (including a
+      cross-claim or counterclaim in a lawsuit) alleging that the Work
+      or a Contribution incorporated within the Work constitutes direct
+      or contributory patent infringement, then any patent licenses
+      granted to You under this License for that Work shall terminate
+      as of the date such litigation is filed.
+
+   4. Redistribution. You may reproduce and distribute copies of the
+      Work or Derivative Works thereof in any medium, with or without
+      modifications, and in Source or Object form, provided that You
+      meet the following conditions:
+
+      (a) You must give any other recipients of the Work or
+          Derivative Works a copy of this License; and
+
+      (b) You must cause any modified files to carry prominent notices
+          stating that You changed the files; and
+
+      (c) You must retain, in the Source form of any Derivative Works
+          that You distribute, all copyright, patent, trademark, and
+          attribution notices from the Source form of the Work,
+          excluding those notices that do not pertain to any part of
+          the Derivative Works; and
+
+      (d) If the Work includes a "NOTICE" text file as part of its
+          distribution, then any Derivative Works that You distribute must
+          include a readable copy of the attribution notices contained
+          within such NOTICE file, excluding those notices that do not
+          pertain to any part of the Derivative Works, in at least one
+          of the following places: within a NOTICE text file distributed
+          as part of the Derivative Works; within the Source form or
+          documentation, if provided along with the Derivative Works; or,
+          within a display generated by the Derivative Works, if and
+          wherever such third-party notices normally appear. The contents
+          of the NOTICE file are for informational purposes only and
+          do not modify the License. You may add Your own attribution
+          notices within Derivative Works that You distribute, alongside
+          or as an addendum to the NOTICE text from the Work, provided
+          that such additional attribution notices cannot be construed
+          as modifying the License.
+
+      You may add Your own copyright statement to Your modifications and
+      may provide additional or different license terms and conditions
+      for use, reproduction, or distribution of Your modifications, or
+      for any such Derivative Works as a whole, provided Your use,
+      reproduction, and distribution of the Work otherwise complies with
+      the conditions stated in this License.
+
+   5. Submission of Contributions. Unless You explicitly state otherwise,
+      any Contribution intentionally submitted for inclusion in the Work
+      by You to the Licensor shall be under the terms and conditions of
+      this License, without any additional terms or conditions.
+      Notwithstanding the above, nothing herein shall supersede or modify
+      the terms of any separate license agreement you may have executed
+      with Licensor regarding such Contributions.
+
+   6. Trademarks. This License does not grant permission to use the trade
+      names, trademarks, service marks, or product names of the Licensor,
+      except as required for reasonable and customary use in describing the
+      origin of the Work and reproducing the content of the NOTICE file.
+
+   7. Disclaimer of Warranty. Unless required by applicable law or
+      agreed to in writing, Licensor provides the Work (and each
+      Contributor provides its Contributions) on an "AS IS" BASIS,
+      WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or
+      implied, including, without limitation, any warranties or conditions
+      of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A
+      PARTICULAR PURPOSE. You are solely responsible for determining the
+      appropriateness of using or redistributing the Work and assume any
+      risks associated with Your exercise of permissions under this License.
+
+   8. Limitation of Liability. In no event and under no legal theory,
+      whether in tort (including negligence), contract, or otherwise,
+      unless required by applicable law (such as deliberate and grossly
+      negligent acts) or agreed to in writing, shall any Contributor be
+      liable to You for damages, including any direct, indirect, special,
+      incidental, or consequential damages of any character arising as a
+      result of this License or out of the use or inability to use the
+      Work (including but not limited to damages for loss of goodwill,
+      work stoppage, computer failure or malfunction, or any and all
+      other commercial damages or losses), even if such Contributor
+      has been advised of the possibility of such damages.
+
+   9. Accepting Warranty or Additional Liability. While redistributing
+      the Work or Derivative Works thereof, You may choose to offer,
+      and charge a fee for, acceptance of support, warranty, indemnity,
+      or other liability obligations and/or rights consistent with this
+      License. However, in accepting such obligations, You may act only
+      on Your own behalf and on Your sole responsibility, not on behalf
+      of any other Contributor, and only if You agree to indemnify,
+      defend, and hold each Contributor harmless for any liability
+      incurred by, or claims asserted against, such Contributor by reason
+      of your accepting any such warranty or additional liability.
+
+   END OF TERMS AND CONDITIONS
+
+   APPENDIX: How to apply the Apache License to your work.
+
+      To apply the Apache License to your work, attach the following
+      boilerplate notice, with the fields enclosed by brackets "[]"
+      replaced with your own identifying information. (Don't include
+      the brackets!)  The text should be enclosed in the appropriate
+      comment syntax for the file format. We also recommend that a
+      file or class name and description of purpose be included on the
+      same "printed page" as the copyright notice for easier
+      identification within third-party archives.
+
+   Copyright [yyyy] [name of copyright owner]
+
+   Licensed under the Apache License, Version 2.0 (the "License");
+   you may not use this file except in compliance with the License.
+   You may obtain a copy of the License at
+
+       http://www.apache.org/licenses/LICENSE-2.0
+
+   Unless required by applicable law or agreed to in writing, software
+   distributed under the License is distributed on an "AS IS" BASIS,
+   WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+   See the License for the specific language governing permissions and
+   limitations under the License.
+
+Patina 0.1.0 — licensing scope / document package revision 8
+Copyright (c) 2026 Gudex (pseudonym of Vladislav Evgenievich Klimov)
+
+Patina-owned software source code and associated software documentation are
+licensed under the MIT License in LICENSE. This applies to the corresponding
+compiled or packaged software as well. Keep the copyright and permission notice
+in copies or substantial portions. No separate commercial software licence is
+required. The MIT grant does not depend on acceptance of service terms.
+
+Third-party software and assets retain their own licences and notices, including
+vendor/gudex-sdk, vendor/pako, Electron/Chromium, pngjs, jpeg-js (BSD-3-Clause package and encoder, Apache-2.0 decoder) and ambientCG
+(CC0-1.0). Preserve those notices. See packaging/legal/THIRD-PARTY.txt in the source tree or
+legal/THIRD-PARTY.txt in the packaged application. The MIT grant does not purport to license third-party rights.
+
+Patina-owned standalone starter graphics are covered by ASSET-LICENSE.txt,
+not by the MIT grant: commercial creative use is permitted without royalties;
+standalone paid resale of covered resources or libraries is not granted.
+Distribution with Patina and free separate redistribution are permitted as
+described there. Brand names and logos retain their separate rights.
+This does not restrict rights already granted by MIT, CC0 or other licences. Name and logo usage is described in the separate brand section of the terms. User-created results
+are not required to adopt MIT merely because Patina was used to create them.
+
+PATINA 0.1.0 — АВТОРСКИЕ ПРАВА И УВЕДОМЛЕНИЯ
+Собственный программный код и сопутствующая документация — MIT (LICENSE); сохраняйте уведомление об авторских правах и разрешении. MIT не зависит от принятия условий сервисов и не требует отдельной коммерческой лицензии. Сторонние компоненты (Gudex SDK, Pako, Electron/Chromium, pngjs, jpeg-js, ambientCG CC0) имеют самостоятельные лицензии. Сведения о сторонних лицензиях: packaging/legal/THIRD-PARTY.txt (исходники) или legal/THIRD-PARTY.txt (сборка). Собственные графические ресурсы — ASSET-LICENSE.txt: коммерческое творческое использование без отчислений, без отдельной платной перепродажи; распространение с Patina и бесплатное отдельное распространение разрешены в соответствии с этой лицензией. Бренд имеет отдельный правовой режим. Права по MIT, CC0 и иным лицензиям сохраняются. Правила использования названия и логотипа изложены в условиях использования. Пользовательские результаты не обязаны распространяться по MIT.
+
+PATINA — STARTER ASSETS / СТАРТОВЫЕ РЕСУРСЫ
+Patina 0.1.0 · Редакция / Revision 8
+Корневой MIT не является общей лицензией на графические ресурсы. Для собственных mesh, baking и tools см. ../../ASSET-LICENSE.txt; исключения — две CC0-модели (CC0-MESHES.txt) и независимые лицензии. Материалы real-materials — ambientCG CC0; происхождение указано в каталоге. Бренд не включён в эту лицензию.
+The root MIT is not a blanket licence for graphics. See ../../ASSET-LICENSE.txt for owned mesh, baking and tools, except the two CC0 meshes (CC0-MESHES.txt) and independent grants. real-materials are ambientCG CC0; see catalogue provenance. Branding is not covered.
+
+PATINA — CC0 1.0 / ОТКАЗ ОТ ПРАВ НА ДВЕ МОДЕЛИ
+Patina 0.1.0 · Редакция / Revision 8 · 28.11.2026
+Климов Владислав Евгеньевич (Gudex) / Vladislav Evgenievich Klimov (Gudex)
+
+Я, Климов Владислав Евгеньевич (Gudex), как правообладатель в пределах принадлежащих мне прав, предоставляю только файлы mesh/patina-fbx-panel.fbx и mesh/uv-quad.ply по CC0 1.0 Universal в пользу общества в целом, для любого лица и любой цели. Отказ от прав по CC0 безотзывен в максимально допустимой законом степени. В пределах принадлежащих мне прав я отказываюсь от авторских и смежных прав в максимально допустимой законом степени; если отказ недействителен, применяется резервное лицензионное разрешение CC0. Ограничение отдельной продажи по ASSET-LICENSE.txt к этим двум моделям не применяется. Остальные файлы настоящим заявлением не охватываются.
+
+I, Vladislav Evgenievich Klimov (Gudex), as the rights holder to the extent of rights I hold, dedicate only mesh/patina-fbx-panel.fbx and mesh/uv-quad.ply under CC0 1.0 Universal for the benefit of the public at large, for any person and any purpose. The CC0 waiver is irrevocable to the fullest extent permitted by law. Copyright and related rights are waived to the fullest extent permitted by law, with the CC0 fallback licence where waiver is ineffective. The separate-resale restriction in ASSET-LICENSE.txt does not apply to these two meshes. No other files are covered by this declaration.
+
+Legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+Local copy: CC0-1.0.txt
+
+Creative Commons Legal Code
+
+CC0 1.0 Universal
+
+    CREATIVE COMMONS CORPORATION IS NOT A LAW FIRM AND DOES NOT PROVIDE
+    LEGAL SERVICES. DISTRIBUTION OF THIS DOCUMENT DOES NOT CREATE AN
+    ATTORNEY-CLIENT RELATIONSHIP. CREATIVE COMMONS PROVIDES THIS
+    INFORMATION ON AN "AS-IS" BASIS. CREATIVE COMMONS MAKES NO WARRANTIES
+    REGARDING THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS
+    PROVIDED HEREUNDER, AND DISCLAIMS LIABILITY FOR DAMAGES RESULTING FROM
+    THE USE OF THIS DOCUMENT OR THE INFORMATION OR WORKS PROVIDED
+    HEREUNDER.
+
+Statement of Purpose
+
+The laws of most jurisdictions throughout the world automatically confer
+exclusive Copyright and Related Rights (defined below) upon the creator
+and subsequent owner(s) (each and all, an "owner") of an original work of
+authorship and/or a database (each, a "Work").
+
+Certain owners wish to permanently relinquish those rights to a Work for
+the purpose of contributing to a commons of creative, cultural and
+scientific works ("Commons") that the public can reliably and without fear
+of later claims of infringement build upon, modify, incorporate in other
+works, reuse and redistribute as freely as possible in any form whatsoever
+and for any purposes, including without limitation commercial purposes.
+These owners may contribute to the Commons to promote the ideal of a free
+culture and the further production of creative, cultural and scientific
+works, or to gain reputation or greater distribution for their Work in
+part through the use and efforts of others.
+
+For these and/or other purposes and motivations, and without any
+expectation of additional consideration or compensation, the person
+associating CC0 with a Work (the "Affirmer"), to the extent that he or she
+is an owner of Copyright and Related Rights in the Work, voluntarily
+elects to apply CC0 to the Work and publicly distribute the Work under its
+terms, with knowledge of his or her Copyright and Related Rights in the
+Work and the meaning and intended legal effect of CC0 on those rights.
+
+1. Copyright and Related Rights. A Work made available under CC0 may be
+protected by copyright and related or neighboring rights ("Copyright and
+Related Rights"). Copyright and Related Rights include, but are not
+limited to, the following:
+
+  i. the right to reproduce, adapt, distribute, perform, display,
+     communicate, and translate a Work;
+ ii. moral rights retained by the original author(s) and/or performer(s);
+iii. publicity and privacy rights pertaining to a person's image or
+     likeness depicted in a Work;
+ iv. rights protecting against unfair competition in regards to a Work,
+     subject to the limitations in paragraph 4(a), below;
+  v. rights protecting the extraction, dissemination, use and reuse of data
+     in a Work;
+ vi. database rights (such as those arising under Directive 96/9/EC of the
+     European Parliament and of the Council of 11 March 1996 on the legal
+     protection of databases, and under any national implementation
+     thereof, including any amended or successor version of such
+     directive); and
+vii. other similar, equivalent or corresponding rights throughout the
+     world based on applicable law or treaty, and any national
+     implementations thereof.
+
+2. Waiver. To the greatest extent permitted by, but not in contravention
+of, applicable law, Affirmer hereby overtly, fully, permanently,
+irrevocably and unconditionally waives, abandons, and surrenders all of
+Affirmer's Copyright and Related Rights and associated claims and causes
+of action, whether now known or unknown (including existing as well as
+future claims and causes of action), in the Work (i) in all territories
+worldwide, (ii) for the maximum duration provided by applicable law or
+treaty (including future time extensions), (iii) in any current or future
+medium and for any number of copies, and (iv) for any purpose whatsoever,
+including without limitation commercial, advertising or promotional
+purposes (the "Waiver"). Affirmer makes the Waiver for the benefit of each
+member of the public at large and to the detriment of Affirmer's heirs and
+successors, fully intending that such Waiver shall not be subject to
+revocation, rescission, cancellation, termination, or any other legal or
+equitable action to disrupt the quiet enjoyment of the Work by the public
+as contemplated by Affirmer's express Statement of Purpose.
+
+3. Public License Fallback. Should any part of the Waiver for any reason
+be judged legally invalid or ineffective under applicable law, then the
+Waiver shall be preserved to the maximum extent permitted taking into
+account Affirmer's express Statement of Purpose. In addition, to the
+extent the Waiver is so judged Affirmer hereby grants to each affected
+person a royalty-free, non transferable, non sublicensable, non exclusive,
+irrevocable and unconditional license to exercise Affirmer's Copyright and
+Related Rights in the Work (i) in all territories worldwide, (ii) for the
+maximum duration provided by applicable law or treaty (including future
+time extensions), (iii) in any current or future medium and for any number
+of copies, and (iv) for any purpose whatsoever, including without
+limitation commercial, advertising or promotional purposes (the
+"License"). The License shall be deemed effective as of the date CC0 was
+applied by Affirmer to the Work. Should any part of the License for any
+reason be judged legally invalid or ineffective under applicable law, such
+partial invalidity or ineffectiveness shall not invalidate the remainder
+of the License, and in such case Affirmer hereby affirms that he or she
+will not (i) exercise any of his or her remaining Copyright and Related
+Rights in the Work or (ii) assert any associated claims and causes of
+action with respect to the Work, in either case contrary to Affirmer's
+express Statement of Purpose.
+
+4. Limitations and Disclaimers.
+
+ a. No trademark or patent rights held by Affirmer are waived, abandoned,
+    surrendered, licensed or otherwise affected by this document.
+ b. Affirmer offers the Work as-is and makes no representations or
+    warranties of any kind concerning the Work, express, implied,
+    statutory or otherwise, including without limitation warranties of
+    title, merchantability, fitness for a particular purpose, non
+    infringement, or the absence of latent or other defects, accuracy, or
+    the present or absence of errors, whether or not discoverable, all to
+    the greatest extent permissible under applicable law.
+ c. Affirmer disclaims responsibility for clearing rights of other persons
+    that may apply to the Work or any use thereof, including without
+    limitation any person's Copyright and Related Rights in the Work.
+    Further, Affirmer disclaims responsibility for obtaining any necessary
+    consents, permissions or other rights required for any use of the
+    Work.
+ d. Affirmer understands and acknowledges that Creative Commons is not a
+    party to this document and has no duty or obligation with respect to
+    this CC0 or use of the Work.
