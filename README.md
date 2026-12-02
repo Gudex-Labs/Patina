@@ -47,6 +47,7 @@ Create a project, import a mesh with UVs, and paint in the 3D viewport or on the
 ```powershell
 npm run check
 npm test
+npm exec --no -- install-electron
 npm run qa:native
 ```
 
